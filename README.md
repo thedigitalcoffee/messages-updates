@@ -1,12 +1,13 @@
-# Messages: latest version 3.6
+# Messages: latest version 3.7
 
-### [⬇ Download Messages 3.6](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-3.6.apk)
+### [⬇ Download Messages 3.7](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-3.7.apk)
 
-**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 3.6, there is nothing to do.
+**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 3.7, there is nothing to do.
 
 **To update:** tap Download, open the file, tap **Install**. Do not uninstall the old app first, or you lose your tags and rules.
 
 ## What's new
+- **3.7** Icon sidebar on the cover screen, filter button beside search
 - **3.6** Sections open within the left half, section colours on the chats side only
 - **3.5** New messages appear without reloading the list
 - **3.4** Uses your phone's own colours, opens much faster
