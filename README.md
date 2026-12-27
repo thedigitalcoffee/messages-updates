@@ -1,12 +1,13 @@
-# Messages: latest version 4.0
+# Messages: latest version 4.1
 
-### [⬇ Download Messages 4.0](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-4.0.apk)
+### [⬇ Download Messages 4.1](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-4.1.apk)
 
-**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 4.0, there is nothing to do.
+**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 4.1, there is nothing to do.
 
 **To update:** tap Download, open the file, tap **Install**. Do not uninstall the old app first, or you lose your tags and rules.
 
 ## What's new
+- **4.1** Archive at the bottom with easy restore, sub-categories as tabs
 - **4.0** Company logos arrive by themselves (uses the internet for logos only, can be switched off in Settings), year in every date
 - **3.8** Contact photos and company icons, contact details, larger chat, straight edges
 - **3.7** Icon sidebar on the cover screen, filter button beside search
