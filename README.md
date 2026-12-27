@@ -1,12 +1,13 @@
-# Messages: latest version 3.3
+# Messages: latest version 3.4
 
-### [⬇ Download Messages 3.3](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-3.3.apk)
+### [⬇ Download Messages 3.4](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-3.4.apk)
 
-**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 3.3, there is nothing to do.
+**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 3.4, there is nothing to do.
 
 **To update:** tap Download, open the file, tap **Install**. Do not uninstall the old app first, or you lose your tags and rules.
 
 ## What's new
+- **3.4** Uses your phone's own colours, opens much faster
 - **3.3** "Remind me" fills in the title, date and time from the message
 - **3.2** SIM labels and tabs, "Remind me" opens the Reminder app, Paid buttons removed
 - **3.1** Update button in Settings
