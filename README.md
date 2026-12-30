@@ -1,14 +1,15 @@
-# Messages: latest version 0.10.0
+# Messages: latest version 0.11.0
 
-### [⬇ Download Messages 0.10.0](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-0.10.0.apk)
+### [⬇ Download Messages 0.11.0](https://github.com/thedigitalcoffee/messages-updates/raw/main/Messages-0.11.0.apk)
 
-**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 0.10.0, there is nothing to do.
+**Compare with your version:** it is shown under **Check for updates** in the app's Settings. If yours is already 0.11.0, there is nothing to do.
 
-**Does yours say 5.0 or lower, like 3.8 or 4.1?** Those are the old numbers, and **0.10.0 is newer**. Old 5.0 is now called 0.9.0.
+**Does yours say 5.0 or lower, like 3.8 or 4.1?** Those are the old numbers, and **0.11.0 is newer**. Old 5.0 is now called 0.9.0.
 
 **To update:** tap Download, open the file, tap **Install**. Do not uninstall the old app first, or you lose your tags and rules.
 
 ## What's new
+- **0.11.0** Glass look in eight colours for light and dark (Settings, Appearance, Glass), bottom bar and Home cards on normal phones and the cover screen, round or square icons, Rules moved to Settings, OTPs hidden on Home
 - **0.10.0** New design in the style of iPhone Messages, left or right hand layout, chat themes with wallpapers, bubble colours and your own photo, faster and steadier lists, reminders on phones without the Samsung Reminder app
 - **0.9.1** New version numbers. Company logos come as soon as the phone allows this app to use the network
 - **0.9.0** Eight chat themes, for one chat or all, and round messages
